@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deskcalc — Calculator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="device" aria-label="Calculator">
+    <header class="device__label">
+      <span class="device__brand">DESKCALC</span>
+      <span class="device__model">MODEL S-04</span>
+    </header>
+
+    <section class="screen" aria-live="polite">
+      <div class="screen__history" id="history">&nbsp;</div>
+      <div class="screen__display" id="display">0</div>
+    </section>
+
+    <div class="keys" id="keys">
+      <button class="key key--fn" data-action="clear">AC</button>
+      <button class="key key--fn" data-action="backspace">⌫</button>
+      <button class="key key--fn" data-action="percent">%</button>
+      <button class="key key--op" data-op="÷">÷</button>
+
+      <button class="key key--num" data-num="7">7</button>
+      <button class="key key--num" data-num="8">8</button>
+      <button class="key key--num" data-num="9">9</button>
+      <button class="key key--op" data-op="×">×</button>
+
+      <button class="key key--num" data-num="4">4</button>
+      <button class="key key--num" data-num="5">5</button>
+      <button class="key key--num" data-num="6">6</button>
+      <button class="key key--op" data-op="−">−</button>
+
+      <button class="key key--num" data-num="1">1</button>
+      <button class="key key--num" data-num="2">2</button>
+      <button class="key key--num" data-num="3">3</button>
+      <button class="key key--op" data-op="+">+</button>
+
+      <button class="key key--num key--zero" data-num="0">0</button>
+      <button class="key key--num" data-action="decimal">.</button>
+      <button class="key key--eq" data-action="equals">=</button>
+    </div>
+
+    <footer class="device__footer">
+      <span class="dot"></span>
+      <span>keyboard ready</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
